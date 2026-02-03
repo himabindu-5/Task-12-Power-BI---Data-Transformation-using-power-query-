@@ -1,0 +1,10 @@
+Task 12 – Power BI Data Transformation using Power Query
+
+• Imported HR Analytics dataset into Power BI.
+• Removed unnecessary columns.
+• Renamed columns for better readability.
+• Handled missing values where applicable.
+• Corrected data types.
+• Created Age Group and Salary Band using conditional columns.
+• Performed column merge to create business-friendly fields.
+• Applied transformations and built basic visuals to validate data.
